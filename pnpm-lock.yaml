@@ -29,9 +29,12 @@ importers:
       axios:
         specifier: 1.18.1
         version: 1.18.1
+<<<<<<< HEAD
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
       compare-versions:
         specifier: ^6.1.1
         version: 6.1.1
@@ -59,12 +62,15 @@ importers:
       lodash:
         specifier: ^4.18.1
         version: 4.18.1
+<<<<<<< HEAD
       lucide-react:
         specifier: ^1.98.0
         version: 1.98.0(@types/react@19.3.4)(react@19.3.1)
       motion:
         specifier: ^12.43.0
         version: 12.43.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
       pinia:
         specifier: ^3.0.4
         version: 3.0.4(typescript@6.0.3)(vue@3.5.49(typescript@6.0.3))
@@ -77,9 +83,12 @@ importers:
       react-dom:
         specifier: ^19.3.1
         version: 19.3.1(react@19.3.1)
+<<<<<<< HEAD
       tailwind-merge:
         specifier: ^3.7.3
         version: 3.7.3
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
       toastr:
         specifier: ^2.1.4
         version: 2.1.4
@@ -1431,10 +1440,13 @@ packages:
     resolution: {integrity: sha512-neHB9xuzh/wk0dIHweyAXv2aPGZIVk3pLMe+/RNzINf17fe0OG96QroktYAUm7SM1PBnzTabaLboqqxDyMU+SQ==}
     engines: {node: '>=6'}
 
+<<<<<<< HEAD
   clsx@2.1.1:
     resolution: {integrity: sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==}
     engines: {node: '>=6'}
 
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
   coa@2.0.2:
     resolution: {integrity: sha512-q5/jG+YQnSy4nRTV4F7lPepBJZ8qBNJJDBuJdoejDyLXgmL7IEo+Le2JDZudFTFt7mrCqIRaSjws4ygRCTCAXA==}
     engines: {node: '>= 4.0'}
@@ -2074,6 +2086,7 @@ packages:
   fraction.js@5.3.4:
     resolution: {integrity: sha512-1X1NTtiJphryn/uLQz3whtY6jK3fTqoE3ohKs0tT+Ujr1W59oopxmoEh7Lu5p6vBaPbgoM0bzveAW4Qi5RyWDQ==}
 
+<<<<<<< HEAD
   framer-motion@12.43.0:
     resolution: {integrity: sha512-1eaL3RvR/kAlbG7UYcpMptEyzPoENO0c6w7ZnB3/hh2vSAz/6uGAFn6fdoqTBguNstf3MsFhJHsD/0DHiclG+g==}
     peerDependencies:
@@ -2088,6 +2101,8 @@ packages:
       react-dom:
         optional: true
 
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
   front-matter@4.0.2:
     resolution: {integrity: sha512-I8ZuJ/qG92NWX8i5x1Y8qyj3vizhXS31OxjKDu3LKP+7/qBgfIKValiZIEwoVoJKUHlhWtYrktkxV1XsX+pPlg==}
 
@@ -2744,6 +2759,7 @@ packages:
   lower-case@2.0.2:
     resolution: {integrity: sha512-7fm3l3NAF9WfN6W3JOmf5drwpVqX78JtoGJ3A6W0a6ZnldM41w2fV5D490psKFTpMds8TJse/eHLFFsNHHjHgg==}
 
+<<<<<<< HEAD
   lucide-react@1.98.0:
     resolution: {integrity: sha512-jqgXiyPvRkzU3rubWiLkUdxKnpbqINIL7CEFJVgky/uXlGtWDwKNkWsDgFF06ZrLmOSSDoQoxDkt/VtMtnk1xQ==}
     peerDependencies:
@@ -2753,6 +2769,8 @@ packages:
       '@types/react':
         optional: true
 
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
 
@@ -2970,6 +2988,7 @@ packages:
   mlly@1.8.2:
     resolution: {integrity: sha512-d+ObxMQFmbt10sretNDytwt85VrbkhhUA/JBGm1MPaWJ65Cl4wOgLaB1NYvJSZ0Ef03MMEU/0xpPMXUIQ29UfA==}
 
+<<<<<<< HEAD
   motion-dom@12.43.0:
     resolution: {integrity: sha512-azKON4d9S65PEoFUiQTMTgPheEmzf2QngdRc50AKfJp9Q9mmcBVw22c8eMq9k8kxOFHdL7+WZY7N/5F/lwiDag==}
 
@@ -2990,6 +3009,8 @@ packages:
       react-dom:
         optional: true
 
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
   ms@2.0.0:
     resolution: {integrity: sha512-Tpp60P6IUJDTuOq/5Z8cdskzJujfwqfOTkrwIwj7IRISpnkJnT6SyJ4PCPnGMoFjC9ddhal5KVIYtAt97ix05A==}
 
@@ -3715,9 +3736,12 @@ packages:
       '@eslint/css':
         optional: true
 
+<<<<<<< HEAD
   tailwind-merge@3.7.3:
     resolution: {integrity: sha512-mso1nJGehpi+6B8vjy21KqSBRiH07O2gTohSaf7TjbNTYRtT8CHqKJ+6IykDEhfE8e1UpKX7Cx5WjL3QI7jbrQ==}
 
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
 
@@ -5454,8 +5478,11 @@ snapshots:
       kind-of: 6.0.3
       shallow-clone: 3.0.1
 
+<<<<<<< HEAD
   clsx@2.1.1: {}
 
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
   coa@2.0.2:
     dependencies:
       '@types/q': 1.5.8
@@ -6163,6 +6190,7 @@ snapshots:
 
   fraction.js@5.3.4: {}
 
+<<<<<<< HEAD
   framer-motion@12.43.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       motion-dom: 12.43.0
@@ -6172,6 +6200,8 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
   front-matter@4.0.2:
     dependencies:
       js-yaml: 3.15.3
@@ -6853,12 +6883,15 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
+<<<<<<< HEAD
   lucide-react@1.98.0(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.4
 
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
   magic-string@0.30.21:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
@@ -7139,6 +7172,7 @@ snapshots:
       pkg-types: 1.3.1
       ufo: 1.6.4
 
+<<<<<<< HEAD
   motion-dom@12.43.0:
     dependencies:
       motion-utils: 12.39.0
@@ -7153,6 +7187,8 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
   ms@2.0.0: {}
 
   ms@2.1.3: {}
@@ -7914,8 +7950,11 @@ snapshots:
 
   tailwind-csstree@0.3.3: {}
 
+<<<<<<< HEAD
   tailwind-merge@3.7.3: {}
 
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
   tailwindcss@4.3.5: {}
 
   tapable@2.3.6: {}
